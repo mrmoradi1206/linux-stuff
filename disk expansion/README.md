@@ -208,8 +208,3 @@ Expected final layout:
     the **start sector remains identical**.
 
 ------------------------------------------------------------------------
-
-## Author Notes
-
-This README is generated based on the exact commands used in your
-successful disk expansion and LVM cleanup process.
